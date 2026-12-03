@@ -683,6 +683,62 @@ body:has(.drawer.open) .fab{display:none}
 .plate .weigh,.plate .wrowc{break-inside:avoid}
 .plate .relay .mouth b{font-size:11.5px}
 
+
+.optima-widget { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--terra); border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+.widget-kicker { font-size: 11px; color: var(--terra-d); margin-bottom: 10px; letter-spacing: 0.4px; }
+.widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+.widget-row { background: #FFFFFF; border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+.widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+.widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.widget-options button { background: #FFFFFF; border: 1.5px solid var(--line); border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.2s; font-family: inherit; }
+.widget-options button:hover { background: var(--gold-f); border-color: var(--gold); }
+.widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+.widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+.widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+.widget-feedback { background: #FFFFFF; border-left: 3px solid var(--gold); padding: 10px 14px; font-size: 15px; color: var(--ink); line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+.widget-feedback.show { display: block; }
+.row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+.row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+.row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+.widget-reset { background: transparent; border: 1px solid var(--gold); color: var(--gold-d); border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+.widget-reset:hover { background: var(--gold-f); }
+.ow-scale .widget-options { justify-content: space-between; }
+.ow-scale .widget-options button { flex: 1; text-align: center; }
+.ow-flip { background: #FFFFFF; border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
+.ow-flip .ow-flip-back { display: none; color: var(--ink); }
+.ow-flip.flipped .ow-flip-front { display: none; }
+.ow-flip.flipped .ow-flip-back { display: block; }
+.ow-seq-line { margin: 10px 0 0 0; padding-left: 22px; font-size: 15px; color: var(--ink); line-height: 1.6; }
+.ow-reveal { background: #FFFFFF; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; }
+.ow-reveal summary { cursor: pointer; font-size: 15px; color: #0E1C42; line-height: 1.5; }
+.ow-reveal .ow-reveal-body { margin-top: 10px; font-size: 15px; color: var(--ink); line-height: 1.6; }
+.ow-group { margin: 18px 0; }
+.ow-group .optima-widget { margin: 10px 0; }
+
+.card > .optima-widget,.card > .ow-group{background:none;border:0;border-left:0;padding:0;margin:0}
+.card > .ow-group .optima-widget{background:var(--card)}
+.optima-widget{font-family:inherit}
+.widget-options button,.widget-reset{min-height:40px}
+.plate .ow-seq .ow-seq-pool button:disabled{display:none}
+.plate .ow-seq-line{margin:6px 0 0;padding-left:20px;font-size:14px;line-height:1.4}
+.plate .widget-feedback{margin:6px 0;padding:8px 12px;font-size:14px}
+.plate .widget-question{font-size:16px;margin-bottom:10px}
+.plate .widget-kicker{margin-bottom:6px}
+.plate .ow-reveal summary,.plate .ow-reveal .ow-reveal-body{font-size:14px;line-height:1.5}
+.plate .widget-row{padding:6px 10px;margin-bottom:5px}
+.plate .widget-row-prompt{font-size:14px;margin-bottom:4px;line-height:1.35}
+.plate .widget-options{gap:6px}
+.plate .widget-options button{padding:3px 10px;font-size:13px;line-height:1.25;min-height:28px}
+.plate .row-feedback{padding:6px 10px;margin-top:6px;font-size:13px;line-height:1.4}
+.plate .row-feedback.folded{display:none}
+.plate .widget-row-prompt{cursor:pointer}
+.plate .ow-group .optima-widget{padding:8px 12px;margin:6px 0}
+.plate .ow-group .optima-widget + .optima-widget .widget-kicker{display:none}
+.plate .ow-flip{padding:10px 14px}
+.plate .ow-flip .ow-flip-front{font-size:16px!important}
+.plate .ow-flip .ow-flip-back{font-size:14px!important;line-height:1.45!important}
+.plate .optima-widget .widget-reset{margin-top:4px;padding:3px 10px}
+.plate .card:has(.optima-widget){break-inside:auto}
 </style>
 </head>
 <body class="">
@@ -957,6 +1013,9 @@ body:has(.drawer.open) .fab{display:none}
   <p class="instr">Cortés disobeyed the governor, sailed anyway, and then ran his ships aground so that no one could turn back. How does a choice like that sit with you? (No wrong answer. Just check in with yourself.)</p>
   <div class="opts" id="ck2"><button class="opt" data-v="0">It looks bold</button><button class="opt" data-v="1">It looks reckless</button><button class="opt" data-v="2">It looks clever</button></div>
 </div>
+<div class="card gold" data-book="plate:c2">
+<div class="optima-widget ow-reflect" data-wid="w19-1-1" data-ra-skip><div class="widget-kicker">&#9889; QUICK CHECK-IN</div><div class="widget-question">Cortés disobeyed the governor, sailed anyway, and then ran his ships aground so that no one could turn back. How does a choice like that sit with you? (No wrong answer. Just check in with yourself.)</div><div class="widget-options"><button data-response="The lesson calls Cortés brave, quick, and persuasive. Hold that next to another word it uses for him, ruthless, as the story goes on.">It looks bold</button><button data-response="That is a fair reading. With about five hundred men and no ships, he had nowhere to go but forward. Watch whether recklessness or planning explains what comes next.">It looks reckless</button><button data-response="The town council did make him the servant of the town, and of the king, rather than of the governor he had defied. Look for the point where cleverness stops and luck begins.">It looks clever</button></div><div class="widget-feedback" role="status"></div><button class="widget-reset">Reset</button></div>
+</div>
 <!-- Part 3 -->
 <figure data-book="fig:c3_1">
   <a href="img/malinche.jpg" target="_blank" rel="noopener"><img src="img/malinche.jpg" alt="Line drawing: a woman stands beside a seated Spanish captain and points as she speaks to native lords bringing food" loading="lazy"></a>
@@ -988,6 +1047,9 @@ body:has(.drawer.open) .fab{display:none}
   <div class="wrow"><button class="btn small" id="trapBtn">&#9888;&#65039; What the Mexica could do</button><button class="btn small" id="welcomeBtn">&#129309; What Moctezuma did</button></div>
   <div class="info" id="czInfo">A narrow road, water on both sides, and a column of strangers.</div>
 </div>
+<div class="card gold" data-book="plate:c4">
+<div class="optima-widget ow-select" data-wid="w19-1-2" data-ra-skip><div class="widget-kicker">&#9889; TRY IT &middot; WHO DID WHAT?</div><div class="widget-question">Choose what the lesson says each of these people or groups did.</div><div class="widget-row" data-correct="0" data-fb="Right. Malintzin explained customs, warned of dangers, and became far more than a translator." data-hint="Aguilar spoke Maya and Spanish. Who could add Nahuatl?"><div class="widget-row-prompt">1. Spoke Nahuatl and Maya and helped Cortés read the politics of the land</div><div class="widget-options"><button data-choice="0">Malintzin (Doña Marina)</button><button data-choice="1">Jerónimo de Aguilar</button><button data-choice="2">A priest sent by Velázquez</button></div></div><div class="widget-row" data-correct="2" data-fb="Right. The Tlaxcalans had never been conquered by the Mexica, so they offered an alliance against their old enemy." data-hint="Cempoala joined him at once, and Cholula was friendly to the Mexica. Which group fought first?"><div class="widget-row-prompt">2. Fought the Spaniards hard, lost, and then offered an alliance against an old enemy</div><div class="widget-options"><button data-choice="0">The people of Cempoala</button><button data-choice="1">The people of Cholula</button><button data-choice="2">The Tlaxcalans</button></div></div><div class="widget-row" data-correct="1" data-fb="Right. Within days Cortés seized Moctezuma and held him as a hostage, and for months the Spaniards ruled through him." data-hint="The Tlaxcalans were allies, and the governor of Cuba was far away. Who was inside the city?"><div class="widget-row-prompt">3. Seized Moctezuma and held him as a hostage within days of entering the city</div><div class="widget-options"><button data-choice="0">The Tlaxcalans</button><button data-choice="1">Cortés</button><button data-choice="2">The governor of Cuba</button></div></div><button class="widget-reset">Reset</button></div>
+</div>
 <!-- Part 5 -->
 <div class="magnote" data-book="fig:c5_2"><img src="img/magister.jpg" alt=""><div><b>Mr. Magister</b><p>Two accounts, and neither can be checked against the other. The lesson says so out loud, then builds on what is not in doubt. Do the same when sources disagree.</p></div></div>
 <figure data-book="fig:c5_3">
@@ -1004,6 +1066,9 @@ body:has(.drawer.open) .fab{display:none}
   <div class="label">Remember This?</div>
   <p class="instr">Answer in your head, then tap to flip.</p>
   <div class="flips" id="flips"></div>
+</div>
+<div class="card gold" data-book="plate:c5">
+<div class="ow-group" data-wid="w19-1-3" data-ra-skip><div class="optima-widget" data-ra-skip><div class="widget-kicker">&#9889; REMEMBER THIS?</div><div class="ow-flip" tabindex="0" role="button"><div class="ow-flip-front" style="font-size:18px;color:#0E1C42;">What was the Sad Night?<div style="font-size:11px;color:#6b7a99;margin-top:6px;">(tap to flip)</div></div><div class="ow-flip-back" style="font-size:16px;line-height:1.55;">On the night of June 30, 1520, the Spaniards tried to flee along a road over the lake and were cut to pieces. Hundreds of Spaniards and many more of their allies died.</div></div><button class="widget-reset">Reset</button></div><div class="optima-widget" data-ra-skip><div class="widget-kicker">&#9889; REMEMBER THIS?</div><div class="ow-flip" tabindex="0" role="button"><div class="ow-flip-front" style="font-size:18px;color:#0E1C42;">What did Cortés build to take the city from the lake?<div style="font-size:11px;color:#6b7a99;margin-top:6px;">(tap to flip)</div></div><div class="ow-flip-back" style="font-size:16px;line-height:1.55;">Thirteen small warships, built in pieces and carried to the lake. In 1521 he sealed off the city, cut its water supply, and starved it.</div></div><button class="widget-reset">Reset</button></div><div class="optima-widget" data-ra-skip><div class="widget-kicker">&#9889; REMEMBER THIS?</div><div class="ow-flip" tabindex="0" role="button"><div class="ow-flip-front" style="font-size:18px;color:#0E1C42;">What reached Tenochtitlan late in 1520, and why did it matter?<div style="font-size:11px;color:#6b7a99;margin-top:6px;">(tap to flip)</div></div><div class="ow-flip-back" style="font-size:16px;line-height:1.55;">Smallpox. The Mexica had no resistance to it, and it killed a large share of the city, including the new ruler. No general had planned it.</div></div><button class="widget-reset">Reset</button></div></div>
 </div>
 <!-- Part 6 -->
 <div class="card gold" id="guessBack" data-book="open:6"><div class="reveal"><div id="guessBackText"></div></div></div>
@@ -2053,6 +2118,91 @@ function bootReader() {
   if (document.fonts) document.fonts.ready.then(() => layout(false));
 }
 
+
+
+/* ---------- course widget pack (optima_widgets.py) ---------- */
+
+(function () {
+  function shuffle(pool) {
+    var bs = [].slice.call(pool.children), n = bs.length, ok = false, i, j, t;
+    if (n < 3) return;
+    while (!ok) {
+      for (i = n - 1; i > 0; i--) { j = Math.floor(Math.random() * (i + 1)); t = bs[i]; bs[i] = bs[j]; bs[j] = t; }
+      for (i = 0; i < n; i++) { if (+bs[i].dataset.pos !== i + 1) { ok = true; break; } }
+    }
+    bs.forEach(function (b) { pool.appendChild(b); });
+  }
+  document.querySelectorAll('.ow-seq-pool').forEach(shuffle);
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); b.disabled = false; });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
+      w.querySelectorAll('details').forEach(function (d) { d.removeAttribute('open'); });
+      w.querySelectorAll('.ow-seq-line').forEach(function (l) { l.innerHTML = ''; });
+      w.querySelectorAll('.ow-seq-pool').forEach(shuffle);
+      return;
+    }
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      var right = row.dataset.correct.split(',').indexOf(sBtn.dataset.choice) !== -1;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right ? (sBtn.dataset.fb || row.dataset.fb || 'Right.') : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+    var sq = e.target.closest('.ow-seq .ow-seq-pool button');
+    if (sq && !sq.disabled) {
+      var sw = sq.closest('.ow-seq'), line = sw.querySelector('.ow-seq-line'), sf = sw.querySelector('.widget-feedback');
+      var next = line.children.length + 1;
+      if (+sq.dataset.pos === next) {
+        var li = document.createElement('li'); li.textContent = sq.textContent; line.appendChild(li);
+        sq.disabled = true; sq.classList.add('correct');
+        if (next === +sw.dataset.n) { sf.textContent = sw.dataset.fb || 'Right.'; sf.classList.add('show'); }
+        else { sf.classList.remove('show'); sf.textContent = ''; }
+      } else {
+        sq.classList.add('incorrect');
+        sf.textContent = sw.dataset.hint || 'Not quite. Try again.'; sf.classList.add('show');
+        setTimeout(function () { sq.classList.remove('incorrect'); }, 700);
+      }
+      return;
+    }
+    var flip = e.target.closest('.ow-flip');
+    if (flip) { flip.classList.toggle('flipped'); return; }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    var f = e.target.closest && e.target.closest('.ow-flip');
+    if (f) { e.preventDefault(); f.classList.toggle('flipped'); }
+  });
+})();
+
+/* book-layout fold (course layer, after the widget engine): in a select or scale widget only the row just answered keeps its
+   explanation open, so a three-row widget stays on one page; tap a question to read an earlier explanation again */
+document.addEventListener('click', e => {
+  const b = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
+  const q = e.target.closest('.ow-select .widget-row-prompt, .ow-scale .widget-row-prompt');
+  const row = (b || q) && (b || q).closest('.widget-row');
+  if (!row) return;
+  row.closest('.optima-widget').querySelectorAll('.widget-row').forEach(r => { const f = r.querySelector('.row-feedback'); if (f) f.classList.toggle('folded', r !== row); });
+});
 
 /* ---------- boot ---------- */
 drawQuiz();
